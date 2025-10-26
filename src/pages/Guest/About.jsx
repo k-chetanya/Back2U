@@ -2,24 +2,6 @@ import React from 'react';
 import { FaUsers, FaShieldAlt, FaHeart, FaRocket, FaAward, FaHandshake } from 'react-icons/fa';
 
 const About = ({ theme }) => {
-  const teamMembers = [
-    {
-      name: "Sarah Johnson",
-      role: "Founder & CEO",
-      description: "Passionate about connecting people with their lost belongings."
-    },
-    {
-      name: "Mike Chen",
-      role: "Tech Lead",
-      description: "Ensuring our platform is fast, secure, and user-friendly."
-    },
-    {
-      name: "Emily Davis",
-      role: "Community Manager",
-      description: "Building and nurturing our amazing community of helpers."
-    }
-  ];
-
   const values = [
     {
       icon: <FaHeart />,
@@ -123,36 +105,6 @@ const About = ({ theme }) => {
       color: '#666',
       lineHeight: '1.6',
     },
-    teamGrid: {
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-      gap: '30px',
-      marginTop: '40px',
-    },
-    teamCard: {
-      textAlign: 'center',
-      padding: '30px',
-      background: 'linear-gradient(135deg, #667eea, #764ba2)',
-      borderRadius: '15px',
-      color: 'white',
-      transition: 'transform 0.3s ease',
-    },
-    teamName: {
-      fontSize: '1.4rem',
-      fontWeight: 'bold',
-      marginBottom: '10px',
-    },
-    teamRole: {
-      fontSize: '1.1rem',
-      opacity: 0.9,
-      marginBottom: '15px',
-      fontStyle: 'italic',
-    },
-    teamDescription: {
-      fontSize: '0.95rem',
-      opacity: 0.8,
-      lineHeight: '1.5',
-    },
     stats: {
       display: 'grid',
       gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
@@ -235,20 +187,6 @@ const About = ({ theme }) => {
                 <div style={styles.valueIcon}>{value.icon}</div>
                 <h3 style={styles.valueTitle}>{value.title}</h3>
                 <p style={styles.valueDescription}>{value.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Team Section */}
-        <div style={styles.section}>
-          <h2 style={styles.sectionTitle}>Meet Our Team</h2>
-          <div style={styles.teamGrid}>
-            {teamMembers.map((member, index) => (
-              <div key={index} style={styles.teamCard}>
-                <h3 style={styles.teamName}>{member.name}</h3>
-                <p style={styles.teamRole}>{member.role}</p>
-                <p style={styles.teamDescription}>{member.description}</p>
               </div>
             ))}
           </div>
